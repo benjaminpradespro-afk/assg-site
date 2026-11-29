@@ -4,7 +4,7 @@ const MAJ_RESULTATS = "29 novembre 2026";
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
     "classement": [
-      ["Aurillac FC 2",21,7,7,0,0,27,6,21,580563],
+      ["Aurillac FC 2",24,8,8,0,0,32,6,26,580563],
       ["AS Espinat F. 1",19,7,6,1,0,19,6,13,533889],
       ["Esp. Ceyratoise 2",16,8,5,1,2,23,13,10,529030],
       ["Am. Laïq. de Quinssaines 1",15,8,4,3,1,14,8,6,522999],
@@ -15,7 +15,7 @@ const EQUIPES = [
       ["CS Pont-du-Château 1",7,8,2,1,5,12,21,-9,520152],
       ["AM.S Belbexoise 1",5,8,1,2,5,12,20,-8,531699],
       ["CS de Volvic 1",5,8,1,2,5,10,22,-12,506562],
-      ["AS Cheminots St-Germain-des-Fossés 1",1,7,0,1,6,7,18,-11,506298]
+      ["AS Cheminots St-Germain-des-Fossés 1",1,8,0,1,7,7,23,-16,506298]
     ],
     "matchs": [
       {"a":8,"adv":"FC Thiers Auvergne","c":"Coupe de France","d":"2026-08-30","dom":false,"h":0,"logo":582753,"t":"14:30"},
@@ -49,14 +49,14 @@ const EQUIPES = [
   {"club":"AS St Genès Champanelle 2","court":"D2","id":"s2","niveau":"Départemental 2 · Poule A","nom":"Seniors 2",
     "classement": [
       ["FC Sauxillanges St-Babel Brenat 1",24,9,8,0,1,22,6,16,560797],
+      ["US Vic-le-Comte 2",21,9,7,0,2,19,8,11,506559],
       ["Esp. Ceyratoise 3",18,9,5,3,1,16,3,13,529030],
-      ["US Vic-le-Comte 2",18,8,6,0,2,15,7,8,506559],
       ["Entente Vallée de la Dordogne 1",16,9,5,1,3,13,11,2,561223],
       ["St-Amant et Tallende SC 1",14,9,4,2,3,11,12,-1,564178],
       ["ES St-Germinoise 1",11,8,3,2,3,13,9,4,516806],
       ["AS Orcines 2",11,9,3,2,4,17,17,0,520786],
       ["Am. Laïq. S. de Besse Égliseneuve 1",11,9,3,2,4,13,11,2,529900],
-      ["US Issoire A. du Mas 3",10,8,3,1,4,8,12,-4,506507],
+      ["US Issoire A. du Mas 3",10,9,3,1,5,9,16,-7,506507],
       ["Écureuils Franc Rosier 2",7,8,2,1,5,11,17,-6,526932],
       ["AS St Genès Champanelle 2",6,9,2,0,7,14,32,-18,524952],
       ["FC Plauzat-Champeix 1",2,9,0,2,7,4,20,-16,529886]
@@ -94,10 +94,10 @@ const EQUIPES = [
       ["Esp. Ceyratoise 4",17,8,5,2,1,18,11,7,529030],
       ["Am. S. Sugérienne 1",16,8,5,1,2,24,9,15,551900],
       ["AS Romagnat 3",15,8,4,3,1,25,14,11,516330],
-      ["AS Moissat 2",13,8,4,1,3,20,13,7,525990],
+      ["AS Moissat 2",14,9,4,2,3,21,14,7,525990],
       ["FC St-Julien-de-Coppel 2",9,9,2,3,4,19,25,-6,538404],
       ["CO Veyre-Monton 3",7,8,2,1,5,14,22,-8,532169],
-      ["ES St-Germinoise 2",5,7,1,2,4,7,16,-9,516806],
+      ["ES St-Germinoise 2",6,8,1,3,4,8,17,-9,516806],
       ["CS Auzatois 1",4,8,1,1,6,8,27,-19,535787],
       ["FC Puy de Mur 4",1,8,0,1,7,6,37,-31,564682],
       ["AS St Genès Champanelle 3",0,0,0,0,0,0,0,0,524952]
