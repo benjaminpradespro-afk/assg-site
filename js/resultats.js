@@ -1,5 +1,5 @@
 /* Fichier généré par scripts/maj-resultats.pl : ne pas le modifier à la main. */
-const MAJ_RESULTATS = "28 novembre 2026";
+const MAJ_RESULTATS = "29 novembre 2026";
 
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
@@ -95,9 +95,9 @@ const EQUIPES = [
       ["Am. S. Sugérienne 1",16,8,5,1,2,24,9,15,551900],
       ["AS Romagnat 3",15,8,4,3,1,25,14,11,516330],
       ["AS Moissat 2",13,8,4,1,3,20,13,7,525990],
-      ["FC St-Julien-de-Coppel 2",9,8,2,3,3,13,18,-5,538404],
+      ["FC St-Julien-de-Coppel 2",9,9,2,3,4,19,25,-6,538404],
+      ["CO Veyre-Monton 3",7,8,2,1,5,14,22,-8,532169],
       ["ES St-Germinoise 2",5,7,1,2,4,7,16,-9,516806],
-      ["CO Veyre-Monton 3",4,7,1,1,5,7,16,-9,532169],
       ["CS Auzatois 1",4,8,1,1,6,8,27,-19,535787],
       ["FC Puy de Mur 4",1,8,0,1,7,6,37,-31,564682],
       ["AS St Genès Champanelle 3",0,0,0,0,0,0,0,0,524952]
