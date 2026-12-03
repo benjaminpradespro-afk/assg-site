@@ -1,5 +1,5 @@
 /* Fichier généré par scripts/maj-resultats.pl : ne pas le modifier à la main. */
-const MAJ_RESULTATS = "2 décembre 2026";
+const MAJ_RESULTATS = "3 décembre 2026";
 
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
@@ -72,7 +72,7 @@ const EQUIPES = [
       {"a":6,"adv":"St-Germain-Lembron","c":"Départemental 2","d":"2026-11-08","dom":true,"h":1,"logo":516806,"t":"15:00"},
       {"a":2,"adv":"US Issoire (3)","c":"Départemental 2","d":"2026-11-14","dom":false,"h":0,"logo":506507,"t":"20:00"},
       {"a":2,"adv":"FC2SBB","c":"Départemental 2","d":"2026-11-22","dom":true,"h":1,"logo":560797,"t":"15:00"},
-      {"adv":"Vic-le-Comte (2)","c":"Départemental 2","d":"2026-12-06","dom":false,"logo":506559,"t":"13:00"},
+      {"adv":"Vic-le-Comte (2)","c":"Départemental 2","d":"2026-12-06","dom":false,"logo":506559,"t":"15:00"},
       {"adv":"Vallée de la Dordogne","c":"Départemental 2","d":"2026-12-13","dom":false,"logo":561223,"t":"15:00"},
       {"adv":"Ceyrat (3)","c":"Départemental 2","d":"2027-01-31","dom":true,"logo":529030,"t":"13:00"},
       {"adv":"Plauzat-Champeix","c":"Départemental 2","d":"2027-02-07","dom":false,"logo":529886,"t":"15:00"},
