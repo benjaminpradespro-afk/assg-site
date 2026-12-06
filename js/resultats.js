@@ -1,5 +1,5 @@
 /* Fichier généré par scripts/maj-resultats.pl : ne pas le modifier à la main. */
-const MAJ_RESULTATS = "6 décembre 2026";
+const MAJ_RESULTATS = "7 décembre 2026";
 
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
@@ -11,9 +11,9 @@ const EQUIPES = [
       ["AS Clermont St-Jacques 1",13,9,4,1,4,22,17,5,525985],
       ["US Vallée de l'Authre 2",13,9,4,1,4,15,21,-6,551835],
       ["AS St Genès Champanelle 1",10,8,3,1,4,11,16,-5,524952],
+      ["CS Pont-du-Château 1",10,9,3,1,5,15,23,-8,520152],
       ["AS Varennoise 1",9,9,2,3,4,13,21,-8,508744],
-      ["CS Pont-du-Château 1",7,8,2,1,5,12,21,-9,520152],
-      ["AM.S Belbexoise 1",5,8,1,2,5,12,20,-8,531699],
+      ["AM.S Belbexoise 1",5,9,1,2,6,14,23,-9,531699],
       ["CS de Volvic 1",5,9,1,2,6,11,25,-14,506562],
       ["AS Cheminots St-Germain-des-Fossés 1",1,8,0,1,7,7,23,-16,506298]
     ],
@@ -48,17 +48,17 @@ const EQUIPES = [
   },
   {"club":"AS St Genès Champanelle 2","court":"D2","id":"s2","niveau":"Départemental 2 · Poule A","nom":"Seniors 2",
     "classement": [
-      ["FC Sauxillanges St-Babel Brenat 1",24,9,8,0,1,22,6,16,560797],
+      ["FC Sauxillanges St-Babel Brenat 1",27,10,9,0,1,24,6,18,560797],
+      ["US Vic-le-Comte 2",24,10,8,0,2,23,8,15,506559],
       ["Esp. Ceyratoise 3",21,10,6,3,1,19,4,15,529030],
-      ["US Vic-le-Comte 2",21,9,7,0,2,19,8,11,506559],
       ["St-Amant et Tallende SC 1",17,10,5,2,3,13,13,0,564178],
-      ["Entente Vallée de la Dordogne 1",16,9,5,1,3,13,11,2,561223],
+      ["Entente Vallée de la Dordogne 1",16,10,5,1,4,13,13,0,561223],
       ["ES St-Germinoise 1",14,10,4,2,4,17,13,4,516806],
+      ["US Issoire A. du Mas 3",13,10,4,1,5,12,18,-6,506507],
       ["AS Orcines 2",11,9,3,2,4,17,17,0,520786],
-      ["Am. Laïq. S. de Besse Égliseneuve 1",11,9,3,2,4,13,11,2,529900],
-      ["US Issoire A. du Mas 3",10,9,3,1,5,9,16,-7,506507],
+      ["Am. Laïq. S. de Besse Égliseneuve 1",11,10,3,2,5,15,14,1,529900],
       ["Écureuils Franc Rosier 2",7,10,2,1,7,13,22,-9,526932],
-      ["AS St Genès Champanelle 2",6,9,2,0,7,14,32,-18,524952],
+      ["AS St Genès Champanelle 2",6,10,2,0,8,14,36,-22,524952],
       ["FC Plauzat-Champeix 1",2,9,0,2,7,4,20,-16,529886]
     ],
     "matchs": [
@@ -72,7 +72,7 @@ const EQUIPES = [
       {"a":6,"adv":"St-Germain-Lembron","c":"Départemental 2","d":"2026-11-08","dom":true,"h":1,"logo":516806,"t":"15:00"},
       {"a":2,"adv":"US Issoire (3)","c":"Départemental 2","d":"2026-11-14","dom":false,"h":0,"logo":506507,"t":"20:00"},
       {"a":2,"adv":"FC2SBB","c":"Départemental 2","d":"2026-11-22","dom":true,"h":1,"logo":560797,"t":"15:00"},
-      {"adv":"Vic-le-Comte (2)","c":"Départemental 2","d":"2026-12-06","dom":false,"logo":506559,"t":"15:00"},
+      {"a":0,"adv":"Vic-le-Comte (2)","c":"Départemental 2","d":"2026-12-06","dom":false,"h":4,"logo":506559,"t":"15:00"},
       {"adv":"Vallée de la Dordogne","c":"Départemental 2","d":"2026-12-13","dom":false,"logo":561223,"t":"15:00"},
       {"adv":"Ceyrat (3)","c":"Départemental 2","d":"2027-01-31","dom":true,"logo":529030,"t":"13:00"},
       {"adv":"Plauzat-Champeix","c":"Départemental 2","d":"2027-02-07","dom":false,"logo":529886,"t":"15:00"},
@@ -89,17 +89,17 @@ const EQUIPES = [
   },
   {"avis":"Cette équipe est enregistrée en forfait général en championnat par la FFF. Aucun match n'est programmé.","club":"AS St Genès Champanelle 3","court":"D4","id":"s3","niveau":"Départemental 4 · Poule A","nom":"Seniors 3",
     "classement": [
-      ["US Val de Couze Chambon 2",19,8,6,1,1,23,5,18,542828],
+      ["US Val de Couze Chambon 2",22,9,7,1,1,26,5,21,542828],
+      ["Am. S. Sugérienne 1",19,9,6,1,2,32,9,23,551900],
       ["Pérignat FC 1",17,8,5,2,1,21,6,15,546837],
       ["Esp. Ceyratoise 4",17,8,5,2,1,18,11,7,529030],
-      ["Am. S. Sugérienne 1",16,8,5,1,2,24,9,15,551900],
-      ["AS Romagnat 3",15,8,4,3,1,25,14,11,516330],
+      ["AS Romagnat 3",15,9,4,3,2,25,17,8,516330],
       ["AS Moissat 2",14,9,4,2,3,21,14,7,525990],
-      ["FC St-Julien-de-Coppel 2",9,9,2,3,4,19,25,-6,538404],
-      ["CO Veyre-Monton 3",7,8,2,1,5,14,22,-8,532169],
-      ["ES St-Germinoise 2",6,8,1,3,4,8,17,-9,516806],
-      ["CS Auzatois 1",4,8,1,1,6,8,27,-19,535787],
-      ["FC Puy de Mur 4",1,8,0,1,7,6,37,-31,564682],
+      ["FC St-Julien-de-Coppel 2",12,10,3,3,4,24,27,-3,538404],
+      ["CO Veyre-Monton 3",10,9,3,1,5,17,22,-5,532169],
+      ["ES St-Germinoise 2",6,9,1,3,5,10,22,-12,516806],
+      ["CS Auzatois 1",4,9,1,1,7,8,35,-27,535787],
+      ["FC Puy de Mur 4",1,9,0,1,8,6,40,-34,564682],
       ["AS St Genès Champanelle 3",0,0,0,0,0,0,0,0,524952]
     ],
     "matchs": [
