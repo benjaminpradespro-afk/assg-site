@@ -1,20 +1,20 @@
 /* Fichier généré par scripts/maj-resultats.pl : ne pas le modifier à la main. */
-const MAJ_RESULTATS = "5 décembre 2026";
+const MAJ_RESULTATS = "6 décembre 2026";
 
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
     "classement": [
-      ["Aurillac FC 2",24,8,8,0,0,32,6,26,580563],
-      ["AS Espinat F. 1",22,8,7,1,0,20,6,14,533889],
-      ["Esp. Ceyratoise 2",16,8,5,1,2,23,13,10,529030],
-      ["Am. Laïq. de Quinssaines 1",15,8,4,3,1,14,8,6,522999],
-      ["US Vallée de l'Authre 2",13,8,4,1,3,14,15,-1,551835],
-      ["AS Clermont St-Jacques 1",10,8,3,1,4,19,16,3,525985],
+      ["Aurillac FC 2",25,9,8,1,0,33,7,26,580563],
+      ["AS Espinat F. 1",23,9,7,2,0,21,7,14,533889],
+      ["Am. Laïq. de Quinssaines 1",18,9,5,3,1,20,9,11,522999],
+      ["Esp. Ceyratoise 2",17,9,5,2,2,24,14,10,529030],
+      ["AS Clermont St-Jacques 1",13,9,4,1,4,22,17,5,525985],
+      ["US Vallée de l'Authre 2",13,9,4,1,4,15,21,-6,551835],
       ["AS St Genès Champanelle 1",10,8,3,1,4,11,16,-5,524952],
-      ["AS Varennoise 1",8,8,2,2,4,12,20,-8,508744],
+      ["AS Varennoise 1",9,9,2,3,4,13,21,-8,508744],
       ["CS Pont-du-Château 1",7,8,2,1,5,12,21,-9,520152],
       ["AM.S Belbexoise 1",5,8,1,2,5,12,20,-8,531699],
-      ["CS de Volvic 1",5,8,1,2,5,10,22,-12,506562],
+      ["CS de Volvic 1",5,9,1,2,6,11,25,-14,506562],
       ["AS Cheminots St-Germain-des-Fossés 1",1,8,0,1,7,7,23,-16,506298]
     ],
     "matchs": [
@@ -49,15 +49,15 @@ const EQUIPES = [
   {"club":"AS St Genès Champanelle 2","court":"D2","id":"s2","niveau":"Départemental 2 · Poule A","nom":"Seniors 2",
     "classement": [
       ["FC Sauxillanges St-Babel Brenat 1",24,9,8,0,1,22,6,16,560797],
+      ["Esp. Ceyratoise 3",21,10,6,3,1,19,4,15,529030],
       ["US Vic-le-Comte 2",21,9,7,0,2,19,8,11,506559],
-      ["Esp. Ceyratoise 3",18,9,5,3,1,16,3,13,529030],
+      ["St-Amant et Tallende SC 1",17,10,5,2,3,13,13,0,564178],
       ["Entente Vallée de la Dordogne 1",16,9,5,1,3,13,11,2,561223],
-      ["ES St-Germinoise 1",14,9,4,2,3,16,10,6,516806],
-      ["St-Amant et Tallende SC 1",14,9,4,2,3,11,12,-1,564178],
+      ["ES St-Germinoise 1",14,10,4,2,4,17,13,4,516806],
       ["AS Orcines 2",11,9,3,2,4,17,17,0,520786],
       ["Am. Laïq. S. de Besse Égliseneuve 1",11,9,3,2,4,13,11,2,529900],
       ["US Issoire A. du Mas 3",10,9,3,1,5,9,16,-7,506507],
-      ["Écureuils Franc Rosier 2",7,9,2,1,6,12,20,-8,526932],
+      ["Écureuils Franc Rosier 2",7,10,2,1,7,13,22,-9,526932],
       ["AS St Genès Champanelle 2",6,9,2,0,7,14,32,-18,524952],
       ["FC Plauzat-Champeix 1",2,9,0,2,7,4,20,-16,529886]
     ],
