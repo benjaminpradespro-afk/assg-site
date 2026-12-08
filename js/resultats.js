@@ -1,5 +1,5 @@
 /* Fichier généré par scripts/maj-resultats.pl : ne pas le modifier à la main. */
-const MAJ_RESULTATS = "7 décembre 2026";
+const MAJ_RESULTATS = "8 décembre 2026";
 
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
@@ -90,9 +90,9 @@ const EQUIPES = [
   {"avis":"Cette équipe est enregistrée en forfait général en championnat par la FFF. Aucun match n'est programmé.","club":"AS St Genès Champanelle 3","court":"D4","id":"s3","niveau":"Départemental 4 · Poule A","nom":"Seniors 3",
     "classement": [
       ["US Val de Couze Chambon 2",22,9,7,1,1,26,5,21,542828],
+      ["Esp. Ceyratoise 4",20,9,6,2,1,20,12,8,529030],
       ["Am. S. Sugérienne 1",19,9,6,1,2,32,9,23,551900],
-      ["Pérignat FC 1",17,8,5,2,1,21,6,15,546837],
-      ["Esp. Ceyratoise 4",17,8,5,2,1,18,11,7,529030],
+      ["Pérignat FC 1",17,9,5,2,2,22,8,14,546837],
       ["AS Romagnat 3",15,9,4,3,2,25,17,8,516330],
       ["AS Moissat 2",14,9,4,2,3,21,14,7,525990],
       ["FC St-Julien-de-Coppel 2",12,10,3,3,4,24,27,-3,538404],
