@@ -1,21 +1,21 @@
 /* Fichier généré par scripts/maj-resultats.pl : ne pas le modifier à la main. */
-const MAJ_RESULTATS = "11 décembre 2026";
+const MAJ_RESULTATS = "12 décembre 2026";
 
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
     "classement": [
-      ["Aurillac FC 2",25,9,8,1,0,33,7,26,580563],
+      ["Aurillac FC 2",25,10,8,1,1,34,9,25,580563],
       ["AS Espinat F. 1",23,9,7,2,0,21,7,14,533889],
+      ["Esp. Ceyratoise 2",20,10,6,2,2,26,15,11,529030],
       ["Am. Laïq. de Quinssaines 1",18,9,5,3,1,20,9,11,522999],
-      ["Esp. Ceyratoise 2",17,9,5,2,2,24,14,10,529030],
-      ["AS Clermont St-Jacques 1",13,9,4,1,4,22,17,5,525985],
+      ["AS Clermont St-Jacques 1",13,10,4,1,5,22,18,4,525985],
       ["US Vallée de l'Authre 2",13,9,4,1,4,15,21,-6,551835],
       ["AS St Genès Champanelle 1",10,8,3,1,4,11,16,-5,524952],
       ["CS Pont-du-Château 1",10,9,3,1,5,15,23,-8,520152],
       ["AS Varennoise 1",9,9,2,3,4,13,21,-8,508744],
       ["AM.S Belbexoise 1",5,9,1,2,6,14,23,-9,531699],
       ["CS de Volvic 1",5,9,1,2,6,11,25,-14,506562],
-      ["AS Cheminots St-Germain-des-Fossés 1",1,8,0,1,7,7,23,-16,506298]
+      ["AS Cheminots St-Germain-des-Fossés 1",4,9,1,1,7,8,23,-15,506298]
     ],
     "matchs": [
       {"a":8,"adv":"FC Thiers Auvergne","c":"Coupe de France","d":"2026-08-30","dom":false,"h":0,"logo":582753,"t":"14:30"},
