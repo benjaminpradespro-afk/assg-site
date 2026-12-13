@@ -1,5 +1,5 @@
 /* Fichier généré par scripts/maj-resultats.pl : ne pas le modifier à la main. */
-const MAJ_RESULTATS = "12 décembre 2026";
+const MAJ_RESULTATS = "13 décembre 2026";
 
 const EQUIPES = [
   {"club":"AS St Genès Champanelle 1","court":"R3","id":"s1","niveau":"Régional 3 · Poule B","nom":"Seniors 1",
@@ -10,11 +10,11 @@ const EQUIPES = [
       ["Am. Laïq. de Quinssaines 1",18,9,5,3,1,20,9,11,522999],
       ["AS Clermont St-Jacques 1",13,10,4,1,5,22,18,4,525985],
       ["US Vallée de l'Authre 2",13,9,4,1,4,15,21,-6,551835],
-      ["AS St Genès Champanelle 1",10,8,3,1,4,11,16,-5,524952],
-      ["CS Pont-du-Château 1",10,9,3,1,5,15,23,-8,520152],
-      ["AS Varennoise 1",9,9,2,3,4,13,21,-8,508744],
+      ["CS Pont-du-Château 1",13,10,4,1,5,19,24,-5,520152],
+      ["AS Varennoise 1",12,10,3,3,4,16,23,-7,508744],
+      ["AS St Genès Champanelle 1",10,9,3,1,5,13,19,-6,524952],
       ["AM.S Belbexoise 1",5,9,1,2,6,14,23,-9,531699],
-      ["CS de Volvic 1",5,9,1,2,6,11,25,-14,506562],
+      ["CS de Volvic 1",5,10,1,2,7,12,29,-17,506562],
       ["AS Cheminots St-Germain-des-Fossés 1",4,9,1,1,7,8,23,-15,506298]
     ],
     "matchs": [
@@ -30,7 +30,7 @@ const EQUIPES = [
       {"a":0,"adv":"AS Espinat","c":"Régional 3","d":"2026-11-08","dom":false,"h":3,"logo":533889,"t":"15:00"},
       {"a":0,"adv":"CS Volvic","c":"Régional 3","d":"2026-11-15","dom":true,"h":2,"logo":506562,"t":"15:00"},
       {"a":2,"adv":"Ceyrat (2)","c":"Régional 3","d":"2026-11-21","dom":false,"h":5,"logo":529030,"t":"18:00"},
-      {"adv":"AS Varennes","c":"Régional 3","d":"2026-12-12","dom":false,"logo":508744,"t":"19:00"},
+      {"a":2,"adv":"AS Varennes","c":"Régional 3","d":"2026-12-12","dom":false,"h":3,"logo":508744,"t":"19:00"},
       {"adv":"St-Germain-des-Fossés","c":"Régional 3","d":"2026-12-20","dom":true,"logo":506298,"t":"15:00"},
       {"adv":"AS Clermont St-Jacques","c":"Régional 3","d":"2027-01-30","dom":false,"logo":525985,"t":"17:30"},
       {"adv":"CS Pont-du-Château","c":"Régional 3","d":"2027-02-07","dom":true,"logo":520152,"t":"15:00"},
@@ -48,9 +48,9 @@ const EQUIPES = [
   },
   {"club":"AS St Genès Champanelle 2","court":"D2","id":"s2","niveau":"Départemental 2 · Poule A","nom":"Seniors 2",
     "classement": [
-      ["FC Sauxillanges St-Babel Brenat 1",27,10,9,0,1,24,6,18,560797],
+      ["FC Sauxillanges St-Babel Brenat 1",28,11,9,1,1,26,8,18,560797],
       ["US Vic-le-Comte 2",24,10,8,0,2,23,8,15,506559],
-      ["Esp. Ceyratoise 3",21,10,6,3,1,19,4,15,529030],
+      ["Esp. Ceyratoise 3",22,11,6,4,1,21,6,15,529030],
       ["St-Amant et Tallende SC 1",17,10,5,2,3,13,13,0,564178],
       ["Entente Vallée de la Dordogne 1",16,10,5,1,4,13,13,0,561223],
       ["ES St-Germinoise 1",14,10,4,2,4,17,13,4,516806],
@@ -89,8 +89,8 @@ const EQUIPES = [
   },
   {"avis":"Cette équipe est enregistrée en forfait général en championnat par la FFF. Aucun match n'est programmé.","club":"AS St Genès Champanelle 3","court":"D4","id":"s3","niveau":"Départemental 4 · Poule A","nom":"Seniors 3",
     "classement": [
-      ["US Val de Couze Chambon 2",22,9,7,1,1,26,5,21,542828],
-      ["Esp. Ceyratoise 4",20,9,6,2,1,20,12,8,529030],
+      ["US Val de Couze Chambon 2",23,10,7,2,1,27,6,21,542828],
+      ["Esp. Ceyratoise 4",21,10,6,3,1,21,13,8,529030],
       ["Am. S. Sugérienne 1",19,9,6,1,2,32,9,23,551900],
       ["Pérignat FC 1",17,9,5,2,2,22,8,14,546837],
       ["AS Romagnat 3",15,9,4,3,2,25,17,8,516330],
