@@ -12,10 +12,10 @@ const EQUIPES = [
       ["CS Pont-du-Château 1",13,10,4,1,5,19,24,-5,520152],
       ["AS Clermont St-Jacques 1",13,10,4,1,5,22,18,4,525985],
       ["AS Varennoise 1",12,10,3,3,4,16,23,-7,508744],
-      ["AS St Genès Champanelle 1",10,9,3,1,5,13,19,-6,524952],
+      ["AS St Genès Champanelle 1",11,10,3,2,5,15,21,-6,524952],
       ["AM.S Belbexoise 1",5,10,1,2,7,14,25,-11,531699],
       ["CS de Volvic 1",5,10,1,2,7,12,29,-17,506562],
-      ["AS Cheminots St-Germain-des-Fossés 1",4,9,1,1,7,8,23,-15,506298]
+      ["AS Cheminots St-Germain-des-Fossés 1",5,10,1,2,7,10,25,-15,506298]
     ],
     "matchs": [
       {"a":8,"adv":"FC Thiers Auvergne","c":"Coupe de France","d":"2026-08-30","dom":false,"h":0,"logo":582753,"t":"14:30"},
@@ -31,7 +31,7 @@ const EQUIPES = [
       {"a":0,"adv":"CS Volvic","c":"Régional 3","d":"2026-11-15","dom":true,"h":2,"logo":506562,"t":"15:00"},
       {"a":2,"adv":"Ceyrat (2)","c":"Régional 3","d":"2026-11-21","dom":false,"h":5,"logo":529030,"t":"18:00"},
       {"a":2,"adv":"AS Varennes","c":"Régional 3","d":"2026-12-12","dom":false,"h":3,"logo":508744,"t":"19:00"},
-      {"adv":"St-Germain-des-Fossés","c":"Régional 3","d":"2026-12-20","dom":true,"logo":506298,"t":"15:00"},
+      {"a":2,"adv":"St-Germain-des-Fossés","c":"Régional 3","d":"2026-12-20","dom":true,"h":2,"logo":506298,"t":"15:00"},
       {"adv":"AS Clermont St-Jacques","c":"Régional 3","d":"2027-01-30","dom":false,"logo":525985,"t":"17:30"},
       {"adv":"CS Pont-du-Château","c":"Régional 3","d":"2027-02-07","dom":true,"logo":520152,"t":"15:00"},
       {"adv":"Quinssaines","c":"Régional 3","d":"2027-02-28","dom":false,"logo":522999,"t":"15:00"},
